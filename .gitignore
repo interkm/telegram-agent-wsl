@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+venv/
+*.log
+chat_history.json
+memos.json
+node_modules/
